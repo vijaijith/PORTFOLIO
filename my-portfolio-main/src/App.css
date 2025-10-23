@@ -1,0 +1,53 @@
+/* app.css */
+
+body {
+  /* gentle full-page gradient using your palette */
+  background: linear-gradient(180deg, #FCF9EA 0%, #BADFDB 40%, #FFA4A4 70%, #FFBDBD 100%);
+  color: #1F2937; /* darker neutral text for contrast on pastel backgrounds */
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+section {
+  background: transparent;
+  padding: 4rem 2rem;
+}
+
+/* Keep card styling but adjusted to match palette & slightly subtle border */
+.card {
+  background: rgba(255, 255, 255, 0.6); /* soft translucent white for cards */
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(31, 41, 55, 0.06);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(31, 41, 55, 0.06);
+  padding: 1.5rem;
+  margin: 1rem 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(31, 41, 55, 0.08);
+}
+
+h2, h3 {
+  color: #374151;
+}
+
+/* small utility tweaks for inputs/buttons using palette */
+input, textarea {
+  outline: none;
+}
+
+button, a {
+  transition: all 0.2s ease;
+}
+
+/* keep responsiveness for the layout boxes */
+@media (min-width: 768px) {
+  section {
+    padding: 4rem 4rem;
+  }
+}
